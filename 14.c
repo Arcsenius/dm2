@@ -107,7 +107,7 @@ int main(){
 	printf("Расширенный алгоритм Евклида нахождения НОД двух чисел и решения соотношения Безу: %d %d\n", x, y);
 	printf("Введите число и степень\n");
 	int exp;
-	double base;
+	long double base;
 	scanf("%Lf %d", &base, &exp);
 	long double result = fast_pow(base, exp);
 	printf("Быстрое возведение в степень: %Lf\n", result);
